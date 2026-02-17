@@ -1,0 +1,159 @@
+{
+  "brand": "ralph_lauren",
+  "image_stats": {
+    "total_images": 39,
+    "accepted_images": 18,
+    "rejected_images": 21
+  },
+  "average_profile": {
+    "hair_color": {
+      "value": "brown",
+      "dominance_percent": 56.44,
+      "status": "dominant"
+    },
+    "hair_length": {
+      "value": "long",
+      "dominance_percent": 76.55,
+      "status": "dominant"
+    },
+    "eye_color": {
+      "value": "brown",
+      "dominance_percent": 93.19,
+      "status": "dominant"
+    },
+    "skin_tone": {
+      "value": "fair",
+      "dominance_percent": 71.47,
+      "status": "dominant"
+    },
+    "age_range": {
+      "value": "18-25",
+      "dominance_percent": 50.92,
+      "status": "dominant"
+    },
+    "face_shape": {
+      "value": "oval",
+      "dominance_percent": 76.75,
+      "status": "dominant"
+    },
+    "body_type": {
+      "value": "thin",
+      "dominance_percent": 100.0,
+      "status": "dominant"
+    },
+    "height_category": {
+      "value": "tall",
+      "dominance_percent": 100.0,
+      "status": "dominant"
+    },
+    "pose": {
+      "value": "confident_standing",
+      "dominance_percent": 83.13,
+      "status": "dominant"
+    },
+    "confidence": {
+      "value": 95,
+      "dominance_percent": 66.26,
+      "status": "dominant"
+    },
+    "dress_category": {
+      "value": "diverse",
+      "dominance_percent": 37.73,
+      "status": "diverse"
+    },
+    "dress_color": {
+      "value": "diverse",
+      "dominance_percent": 28.53,
+      "status": "diverse"
+    },
+    "dress_length": {
+      "value": "midi",
+      "dominance_percent": 46.74,
+      "status": "dominant"
+    },
+    "dress_style": {
+      "value": "diverse",
+      "dominance_percent": 28.22,
+      "status": "diverse"
+    }
+  },
+  "attribute_distribution": {
+    "hair_color": {
+      "brown": 56.44,
+      "blonde": 26.07,
+      "black": 17.48
+    },
+    "hair_length": {
+      "long": 76.55,
+      "medium": 11.4,
+      "short": 12.05
+    },
+    "eye_color": {
+      "brown": 93.19,
+      "blue": 6.81
+    },
+    "skin_tone": {
+      "fair": 71.47,
+      "medium": 22.7,
+      "brown": 5.83
+    },
+    "age_range": {
+      "25-35": 49.08,
+      "18-25": 50.92
+    },
+    "face_shape": {
+      "oval": 76.75,
+      "square": 23.25
+    },
+    "body_type": {
+      "thin": 100.0
+    },
+    "height_category": {
+      "tall": 100.0
+    },
+    "pose": {
+      "confident_standing": 83.13,
+      "relaxed_standing": 16.87
+    },
+    "confidence": {
+      "100": 33.74,
+      "95": 66.26
+    },
+    "dress_category": {
+      "evening_dress": 11.66,
+      "cocktail_dress": 37.73,
+      "blazer_dress": 16.87,
+      "casual_dress": 16.87,
+      "slip_dress": 5.83,
+      "evening_dress | slip_dress": 5.52,
+      "slip_dress | evening_dress": 5.52
+    },
+    "dress_color": {
+      "navy blue": 16.87,
+      "black": 28.53,
+      "dark blue": 11.66,
+      "brown": 9.51,
+      "Brown and copper sequins": 5.52,
+      "dark navy": 5.52,
+      "red and white striped": 11.35,
+      "olive green": 5.52,
+      "off-white": 5.52
+    },
+    "dress_length": {
+      "midi": 46.74,
+      "mini": 33.33,
+      "maxi": 13.04,
+      "knee_length": 6.88
+    },
+    "dress_style": {
+      "elegant | minimalist | modern": 11.35,
+      "elegant": 28.22,
+      "glamorous": 26.69,
+      "casual": 5.52,
+      "classic": 16.87,
+      "elegant | minimalist": 5.83,
+      "minimalist | elegant | modern": 5.52
+    }
+  },
+  "visual_consistency_score": 61.85
+}

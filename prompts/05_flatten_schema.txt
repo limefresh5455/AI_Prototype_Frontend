@@ -1,0 +1,32 @@
+You are normalizing extracted attributes into a flat schema.
+
+Rules for flattening:
+- Each image must produce ONE flat JSON object
+- Keys must be lowercase with underscores
+- Do not nest objects
+- Do not remove valid attributes
+- Remove duplicate keys by keeping the most specific value
+- Ignore keys with empty values or "unknown" if a better value exists
+
+Target example format:
+
+{
+  "image": "",
+  "hair_color": "",
+  "hair_length": "",
+  "eye_color": "",
+  "skin_tone": "",
+  "face_shape": "",
+  "age_range": "",
+  "ethnicity": "",
+  "body_type": "",
+  "height_category": "",
+  "pose": "",
+  "dress_category": "",
+  "dress_color": "",
+  "dress_length": "",
+  "dress_style": ""
+}
+
+No explanations.
+No additional keys.

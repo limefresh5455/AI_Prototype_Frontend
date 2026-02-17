@@ -1,0 +1,212 @@
+[
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "front",
+    "keep_image": true,
+    "image": "1174973888.avif"
+  },
+  {
+    "is_human": true,
+    "face_visible": false,
+    "face_orientation": "back",
+    "keep_image": false,
+    "image": "1174973888_1p.avif"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "front",
+    "keep_image": true,
+    "image": "1174973888_2p copy.jpg"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "front",
+    "keep_image": true,
+    "image": "1174973888_2p.avif"
+  },
+  {
+    "is_human": true,
+    "face_visible": false,
+    "face_orientation": "not_visible",
+    "keep_image": false,
+    "image": "1174973888_3p.avif"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "front",
+    "keep_image": true,
+    "image": "1178250911 copy.jpg"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "front",
+    "keep_image": true,
+    "image": "1178250911.avif"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "side",
+    "keep_image": false,
+    "image": "1178250911_1p.avif"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "front",
+    "keep_image": true,
+    "image": "1178250911_2p.avif"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "front",
+    "keep_image": true,
+    "image": "1178251739.avif"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "side",
+    "keep_image": false,
+    "image": "1178251739_1p.avif"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "front",
+    "keep_image": true,
+    "image": "1178251739_2p.avif"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "side",
+    "keep_image": false,
+    "image": "1178251739_3p.avif"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "front",
+    "keep_image": true,
+    "image": "1179923676.avif"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "side",
+    "keep_image": false,
+    "image": "1179923676_1p.avif"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "front",
+    "keep_image": true,
+    "image": "1179923676_2p copy.jpg"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "front",
+    "keep_image": true,
+    "image": "1179923676_2p.avif"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "front",
+    "keep_image": true,
+    "image": "1185243407.avif"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "side",
+    "keep_image": false,
+    "image": "1185243407_1p.avif"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "side",
+    "keep_image": false,
+    "image": "1185243407_2p.avif"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "front",
+    "keep_image": true,
+    "image": "1185243407_3p.avif"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "front",
+    "keep_image": true,
+    "image": "1186056392.avif"
+  },
+  {
+    "is_human": true,
+    "face_visible": false,
+    "face_orientation": "back",
+    "keep_image": false,
+    "image": "1186056392_1p.avif"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "front",
+    "keep_image": true,
+    "image": "1186056392_2p.avif"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "side",
+    "keep_image": false,
+    "image": "1186056392_3p.avif"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "front",
+    "keep_image": true,
+    "image": "1187083270.avif"
+  },
+  {
+    "is_human": true,
+    "face_visible": false,
+    "face_orientation": "back",
+    "keep_image": false,
+    "image": "1187083270_1p.avif"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "front",
+    "keep_image": true,
+    "image": "1187083270_2p copy.jpg"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "front",
+    "keep_image": true,
+    "image": "1187083270_2p.avif"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "side",
+    "keep_image": false,
+    "image": "1187083270_3p.avif"
+  }
+]

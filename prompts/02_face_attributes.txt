@@ -1,0 +1,33 @@
+Analyze the fully visible, front-facing face of the model.
+
+Use only directly observable visual evidence.
+Do not infer personality, background, or non-visible traits.
+
+Be conservative:
+If an attribute is unclear due to lighting, angle, cropping, makeup, or resolution, return "unknown".
+
+Attribute Guidelines:
+
+Hair Color:
+Base on visible hair strands near the roots. Ignore color casts from lighting.
+
+Hair Length:
+Classify based on visible length relative to shoulders.
+
+Eye Color:
+Only classify if iris color is clearly distinguishable. If eyes are shadowed or too small, return "unknown".
+
+Skin Tone:
+Assess overall facial tone. Ignore shadows and artificial lighting shifts. If lighting distorts perception, return "unknown".
+
+Face Shape:
+Only classify if jawline, forehead width, and chin structure are clearly visible.
+If hair or angle obscures facial structure, return "unknown".
+
+Age Range:
+Estimate approximate visible age only. Use provided range categories.
+
+Confidence:
+Provide a confidence score (0–100) based strictly on image clarity and attribute visibility.
+
+Return only structured values according to the predefined schema.

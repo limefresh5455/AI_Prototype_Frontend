@@ -1,0 +1,275 @@
+[
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "front",
+    "keep_image": true,
+    "image": "1178158691.avif"
+  },
+  {
+    "is_human": true,
+    "face_visible": false,
+    "face_orientation": "back",
+    "keep_image": false,
+    "image": "1178158691_1p.avif"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "front",
+    "keep_image": true,
+    "image": "1178158691_2p.avif"
+  },
+  {
+    "is_human": true,
+    "face_visible": false,
+    "face_orientation": "not_visible",
+    "keep_image": false,
+    "image": "1178158691_3p.avif"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "front",
+    "keep_image": true,
+    "image": "1181957308.avif"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "side",
+    "keep_image": false,
+    "image": "1181957308_1p.avif"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "front",
+    "keep_image": true,
+    "image": "1181957308_2p.avif"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "front",
+    "keep_image": true,
+    "image": "1181957308_3p.avif"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "front",
+    "keep_image": true,
+    "image": "1186708781.avif"
+  },
+  {
+    "is_human": true,
+    "face_visible": false,
+    "face_orientation": "back",
+    "keep_image": false,
+    "image": "1186708781_1p.avif"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "front",
+    "keep_image": true,
+    "image": "1186708781_2p.avif"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "front",
+    "keep_image": false,
+    "image": "1186708781_3p.avif"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "front",
+    "keep_image": true,
+    "image": "1188125359.avif"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "back",
+    "keep_image": false,
+    "image": "1188125359_1p.avif"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "front",
+    "keep_image": true,
+    "image": "1188125359_2p.avif"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "front",
+    "keep_image": false,
+    "image": "1188125359_3p.avif"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "front",
+    "keep_image": true,
+    "image": "ralph lauren slip dress.jpeg"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "front",
+    "keep_image": true,
+    "image": "Ralph_Lauren_similar_black_dress_front.jpeg"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "side",
+    "keep_image": false,
+    "image": "Ralph_Lauren_similar_black_dress_top_half.jpeg"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "side",
+    "keep_image": false,
+    "image": "RL_Cottrell Double-Breasted Cocktail Dress_back.avif"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "front",
+    "keep_image": true,
+    "image": "RL_Cottrell Double-Breasted Cocktail Dress_close.avif"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "front",
+    "keep_image": true,
+    "image": "RL_Cottrell Double-Breasted Cocktail Dress_front.avif"
+  },
+  {
+    "is_human": false,
+    "face_visible": false,
+    "face_orientation": "not_visible",
+    "keep_image": false,
+    "image": "RL_Cottrell Double-Breasted Cocktail Dress_ghost_mannequin.avif"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "side",
+    "keep_image": false,
+    "image": "RL_Cottrell Double-Breasted Cocktail Dress_top_half.avif"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "side",
+    "keep_image": false,
+    "image": "RL_Satin_Midi_Slip_Dress_back.avif"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "side",
+    "keep_image": false,
+    "image": "RL_Satin_Midi_Slip_Dress_close.avif"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "front",
+    "keep_image": true,
+    "image": "RL_Satin_Midi_Slip_Dress_front.avif"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "side",
+    "keep_image": false,
+    "image": "RL_Satin_Midi_Slip_Dress_top_Half.avif"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "side",
+    "keep_image": false,
+    "image": "s7-AI211A89037001_alternate1.avif"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "front",
+    "keep_image": true,
+    "image": "s7-AI211A89037001_alternate10.avif"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "side",
+    "keep_image": false,
+    "image": "s7-AI211A89037001_alternate3.avif"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "front",
+    "keep_image": true,
+    "image": "s7-AI253P03580001_alternate1.avif"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "front",
+    "keep_image": true,
+    "image": "s7-AI253P03580001_alternate10.avif"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "side",
+    "keep_image": false,
+    "image": "s7-AI253P03580001_alternate3.avif"
+  },
+  {
+    "is_human": true,
+    "face_visible": false,
+    "face_orientation": "not_visible",
+    "keep_image": false,
+    "image": "s7-AI253P03580001_alternate4.avif"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "side",
+    "keep_image": false,
+    "image": "s7-AI253P03617001_alternate1.avif"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "front",
+    "keep_image": true,
+    "image": "s7-AI253P03617001_alternate10.avif"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "side",
+    "keep_image": false,
+    "image": "s7-AI253P03617001_alternate3.avif"
+  },
+  {
+    "is_human": true,
+    "face_visible": false,
+    "face_orientation": "not_visible",
+    "keep_image": false,
+    "image": "s7-AI253P03617001_alternate4.avif"
+  }
+]

@@ -1,0 +1,198 @@
+[
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "front",
+    "keep_image": true,
+    "image": "01067004800-a1.jpg"
+  },
+  {
+    "is_human": true,
+    "face_visible": false,
+    "face_orientation": "back",
+    "keep_image": false,
+    "image": "01067004800-a2.jpg"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "side",
+    "keep_image": false,
+    "image": "01067004800-a3.jpg"
+  },
+  {
+    "is_human": true,
+    "face_visible": false,
+    "face_orientation": "not_visible",
+    "keep_image": false,
+    "image": "01067004800-p.jpg"
+  },
+  {
+    "is_human": true,
+    "face_visible": false,
+    "face_orientation": "not_visible",
+    "keep_image": false,
+    "image": "01355011800-a1.jpg"
+  },
+  {
+    "is_human": true,
+    "face_visible": false,
+    "face_orientation": "back",
+    "keep_image": false,
+    "image": "01355011800-a2.jpg"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "front",
+    "keep_image": true,
+    "image": "01355011800-a4.jpg"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "side",
+    "keep_image": false,
+    "image": "01355011800-p.jpg"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "front",
+    "keep_image": true,
+    "image": "02298459093-a1.jpg"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "side",
+    "keep_image": false,
+    "image": "02298459093-a2.jpg"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "front",
+    "keep_image": true,
+    "image": "02298459093-a3.jpg"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "side",
+    "keep_image": false,
+    "image": "02298459093-a4.jpg"
+  },
+  {
+    "is_human": true,
+    "face_visible": false,
+    "face_orientation": "back",
+    "keep_image": false,
+    "image": "02298459093-a5.jpg"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "front",
+    "keep_image": true,
+    "image": "02298459093-p.jpg"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "front",
+    "keep_image": true,
+    "image": "02756144802-a1.jpg"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "side",
+    "keep_image": false,
+    "image": "02756144802-a2.jpg"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "front",
+    "keep_image": true,
+    "image": "02756144802-a3.jpg"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "front",
+    "keep_image": true,
+    "image": "02756144802-p.jpg"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "side",
+    "keep_image": false,
+    "image": "04661309070-a1.jpg"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "front",
+    "keep_image": true,
+    "image": "04661309070-a2.jpg"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "front",
+    "keep_image": true,
+    "image": "04661309070-a3.jpg"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "front",
+    "keep_image": true,
+    "image": "04661309070-a4.jpg"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "front",
+    "keep_image": true,
+    "image": "04661309070-p.jpg"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "front",
+    "keep_image": true,
+    "image": "05344102800-a1.jpg"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "side",
+    "keep_image": false,
+    "image": "05344102800-a2.jpg"
+  },
+  {
+    "is_human": true,
+    "face_visible": false,
+    "face_orientation": "not_visible",
+    "keep_image": false,
+    "image": "05344102800-a3.jpg"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "front",
+    "keep_image": true,
+    "image": "05344102800-a4.jpg"
+  },
+  {
+    "is_human": true,
+    "face_visible": true,
+    "face_orientation": "front",
+    "keep_image": true,
+    "image": "05344102800-p.jpg"
+  }
+]

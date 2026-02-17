@@ -1,0 +1,152 @@
+{
+  "brand": "liverpool",
+  "image_stats": {
+    "total_images": 30,
+    "accepted_images": 18,
+    "rejected_images": 12
+  },
+  "average_profile": {
+    "hair_color": {
+      "value": "brown",
+      "dominance_percent": 69.57,
+      "status": "dominant"
+    },
+    "hair_length": {
+      "value": "long",
+      "dominance_percent": 50.18,
+      "status": "dominant"
+    },
+    "eye_color": {
+      "value": "brown",
+      "dominance_percent": 89.33,
+      "status": "dominant"
+    },
+    "skin_tone": {
+      "value": "fair",
+      "dominance_percent": 81.61,
+      "status": "dominant"
+    },
+    "age_range": {
+      "value": "diverse",
+      "dominance_percent": 41.81,
+      "status": "diverse"
+    },
+    "face_shape": {
+      "value": "oval",
+      "dominance_percent": 100.0,
+      "status": "dominant"
+    },
+    "body_type": {
+      "value": "thin",
+      "dominance_percent": 94.5,
+      "status": "dominant"
+    },
+    "height_category": {
+      "value": "tall",
+      "dominance_percent": 88.63,
+      "status": "dominant"
+    },
+    "pose": {
+      "value": "confident_standing",
+      "dominance_percent": 96.76,
+      "status": "dominant"
+    },
+    "confidence": {
+      "value": 95,
+      "dominance_percent": 77.02,
+      "status": "dominant"
+    },
+    "dress_category": {
+      "value": "evening_dress",
+      "dominance_percent": 56.96,
+      "status": "dominant"
+    },
+    "dress_color": {
+      "value": "diverse",
+      "dominance_percent": 37.22,
+      "status": "diverse"
+    },
+    "dress_length": {
+      "value": "maxi",
+      "dominance_percent": 53.18,
+      "status": "dominant"
+    },
+    "dress_style": {
+      "value": "elegant",
+      "dominance_percent": 71.52,
+      "status": "dominant"
+    }
+  },
+  "attribute_distribution": {
+    "hair_color": {
+      "brown": 69.57,
+      "black": 24.08,
+      "blonde": 6.35
+    },
+    "hair_length": {
+      "long": 50.18,
+      "medium": 18.86,
+      "short": 30.96
+    },
+    "eye_color": {
+      "brown": 89.33,
+      "blue": 10.67
+    },
+    "skin_tone": {
+      "fair": 81.61,
+      "medium": 12.37,
+      "brown": 6.02
+    },
+    "age_range": {
+      "35-45": 17.06,
+      "18-25": 41.81,
+      "25-35": 41.14
+    },
+    "face_shape": {
+      "oval": 100.0
+    },
+    "body_type": {
+      "thin": 94.5,
+      "average": 5.5
+    },
+    "height_category": {
+      "tall": 88.63,
+      "average": 11.37
+    },
+    "pose": {
+      "confident_standing": 96.76,
+      "relaxed_standing": 3.24
+    },
+    "confidence": {
+      "95": 77.02,
+      "100": 22.98
+    },
+    "dress_category": {
+      "evening_dress": 56.96,
+      "cocktail_dress": 43.04
+    },
+    "dress_color": {
+      "blue": 5.5,
+      "pink": 16.83,
+      "black and gold": 17.15,
+      "black": 37.22,
+      "dark green": 5.83,
+      "emerald green": 5.83,
+      "teal blue with a brown and beige floral print": 5.5,
+      "green": 6.15
+    },
+    "dress_length": {
+      "maxi": 53.18,
+      "mini": 17.39,
+      "knee_length": 17.73,
+      "midi": 11.71
+    },
+    "dress_style": {
+      "elegant": 71.52,
+      "glamorous": 17.15,
+      "elegant | modern | classic": 5.5,
+      "elegant | glamorous": 5.83
+    }
+  },
+  "visual_consistency_score": 65.93
+}

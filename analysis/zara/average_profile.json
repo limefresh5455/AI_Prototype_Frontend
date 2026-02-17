@@ -1,0 +1,156 @@
+{
+  "brand": "zara",
+  "image_stats": {
+    "total_images": 28,
+    "accepted_images": 15,
+    "rejected_images": 13
+  },
+  "average_profile": {
+    "hair_color": {
+      "value": "brown",
+      "dominance_percent": 65.12,
+      "status": "dominant"
+    },
+    "eye_color": {
+      "value": "brown",
+      "dominance_percent": 62.07,
+      "status": "dominant"
+    },
+    "skin_tone": {
+      "value": "fair",
+      "dominance_percent": 78.68,
+      "status": "dominant"
+    },
+    "age_range": {
+      "value": "18-25",
+      "dominance_percent": 93.41,
+      "status": "dominant"
+    },
+    "face_shape": {
+      "value": "oval",
+      "dominance_percent": 71.95,
+      "status": "dominant"
+    },
+    "body_type": {
+      "value": "thin",
+      "dominance_percent": 100.0,
+      "status": "dominant"
+    },
+    "pose": {
+      "value": "confident_standing",
+      "dominance_percent": 58.53,
+      "status": "dominant"
+    },
+    "confidence": {
+      "value": 95,
+      "dominance_percent": 80.23,
+      "status": "dominant"
+    },
+    "dress_category": {
+      "value": "cocktail_dress",
+      "dominance_percent": 73.26,
+      "status": "dominant"
+    },
+    "dress_color": {
+      "value": "black",
+      "dominance_percent": 54.65,
+      "status": "dominant"
+    },
+    "dress_style": {
+      "value": "diverse",
+      "dominance_percent": 38.76,
+      "status": "diverse"
+    },
+    "height_category": {
+      "value": "tall",
+      "dominance_percent": 92.94,
+      "status": "dominant"
+    },
+    "dress_length": {
+      "value": "mini",
+      "dominance_percent": 53.12,
+      "status": "dominant"
+    },
+    "hair_length": {
+      "value": "long",
+      "dominance_percent": 61.5,
+      "status": "dominant"
+    }
+  },
+  "attribute_distribution": {
+    "hair_color": {
+      "brown": 65.12,
+      "black": 28.29,
+      "blonde": 6.59
+    },
+    "eye_color": {
+      "brown": 62.07,
+      "blue": 37.93
+    },
+    "skin_tone": {
+      "fair": 78.68,
+      "brown": 21.32
+    },
+    "age_range": {
+      "25-35": 6.59,
+      "18-25": 93.41
+    },
+    "face_shape": {
+      "oval": 71.95,
+      "square": 28.05
+    },
+    "body_type": {
+      "thin": 100.0
+    },
+    "pose": {
+      "confident_standing": 58.53,
+      "walking": 6.98,
+      "seated": 20.93,
+      "relaxed_standing": 6.98,
+      "other": 6.59
+    },
+    "confidence": {
+      "85": 6.59,
+      "95": 80.23,
+      "100": 13.18
+    },
+    "dress_category": {
+      "cocktail_dress": 73.26,
+      "cocktail_dress | evening_dress | slip_dress": 13.18,
+      "slip_dress | evening_dress": 6.98,
+      "slip_dress": 6.59
+    },
+    "dress_color": {
+      "black": 54.65,
+      "charcoal grey": 7.36,
+      "off-white with black polka dots": 11.24,
+      "dark grey": 6.98,
+      "off-white and black": 6.98,
+      "dark gray": 6.2,
+      "White with black polka dots": 6.59
+    },
+    "dress_style": {
+      "minimalist": 27.13,
+      "modern": 38.76,
+      "elegant | minimalist | modern": 6.59,
+      "elegant | modern | glamorous": 6.59,
+      "elegant": 13.95,
+      "elegant | minimalist": 6.98
+    },
+    "height_category": {
+      "tall": 92.94,
+      "average": 7.06
+    },
+    "dress_length": {
+      "mini": 53.12,
+      "midi": 30.8,
+      "knee_length": 8.04,
+      "maxi": 8.04
+    },
+    "hair_length": {
+      "short": 38.5,
+      "long": 61.5
+    }
+  },
+  "visual_consistency_score": 62.67
+}

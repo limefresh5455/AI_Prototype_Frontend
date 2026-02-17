@@ -1,0 +1,182 @@
+[
+  {
+    "hair_color": "brown",
+    "hair_length": "long",
+    "eye_color": "brown",
+    "skin_tone": "fair",
+    "age_range": "25-35",
+    "face_shape": "oval",
+    "confidence_score": 90,
+    "image": "1178158691.avif"
+  },
+  {
+    "hair_color": "brown",
+    "hair_length": "long",
+    "eye_color": "brown",
+    "skin_tone": "fair",
+    "age_range": "18-25",
+    "face_shape": "oval",
+    "confidence_score": 95,
+    "image": "1178158691_2p.avif"
+  },
+  {
+    "hair_color": "blonde",
+    "hair_length": "medium",
+    "eye_color": "unknown",
+    "skin_tone": "fair",
+    "age_range": "25-35",
+    "face_shape": "oval",
+    "confidence_score": 90,
+    "image": "1181957308.avif"
+  },
+  {
+    "hair_color": "blonde",
+    "hair_length": "long",
+    "eye_color": "blue",
+    "skin_tone": "fair",
+    "age_range": "18-25",
+    "face_shape": "oval",
+    "confidence_score": 95,
+    "image": "1181957308_2p.avif"
+  },
+  {
+    "hair_color": "blonde",
+    "hair_length": "long",
+    "eye_color": "unknown",
+    "skin_tone": "fair",
+    "age_range": "25-35",
+    "face_shape": "unknown",
+    "confidence_score": 60,
+    "image": "1181957308_3p.avif"
+  },
+  {
+    "hair_color": "blonde",
+    "hair_length": "medium",
+    "eye_color": "unknown",
+    "skin_tone": "fair",
+    "age_range": "25-35",
+    "face_shape": "square",
+    "confidence_score": 85,
+    "image": "1186708781.avif"
+  },
+  {
+    "hair_color": "blonde",
+    "hair_length": "long",
+    "eye_color": "brown",
+    "skin_tone": "fair",
+    "age_range": "25-35",
+    "face_shape": "square",
+    "confidence_score": 95,
+    "image": "1186708781_2p.avif"
+  },
+  {
+    "hair_color": "brown",
+    "hair_length": "long",
+    "eye_color": "brown",
+    "skin_tone": "fair",
+    "age_range": "18-25",
+    "face_shape": "oval",
+    "confidence_score": 90,
+    "image": "1188125359.avif"
+  },
+  {
+    "hair_color": "brown",
+    "hair_length": "long",
+    "eye_color": "brown",
+    "skin_tone": "fair",
+    "age_range": "18-25",
+    "face_shape": "square",
+    "confidence_score": 95,
+    "image": "1188125359_2p.avif"
+  },
+  {
+    "hair_color": "brown",
+    "hair_length": "short",
+    "eye_color": "brown",
+    "skin_tone": "fair",
+    "age_range": "18-25",
+    "face_shape": "square",
+    "confidence_score": 90,
+    "image": "ralph lauren slip dress.jpeg"
+  },
+  {
+    "hair_color": "brown",
+    "hair_length": "long",
+    "eye_color": "brown",
+    "skin_tone": "fair",
+    "age_range": "25-35",
+    "face_shape": "oval",
+    "confidence_score": 95,
+    "image": "Ralph_Lauren_similar_black_dress_front.jpeg"
+  },
+  {
+    "hair_color": "brown",
+    "hair_length": "long",
+    "eye_color": "brown",
+    "skin_tone": "fair",
+    "age_range": "25-35",
+    "face_shape": "oval",
+    "confidence_score": 95,
+    "image": "RL_Cottrell Double-Breasted Cocktail Dress_close.avif"
+  },
+  {
+    "hair_color": "brown",
+    "hair_length": "long",
+    "eye_color": "brown",
+    "skin_tone": "medium",
+    "age_range": "25-35",
+    "face_shape": "oval",
+    "confidence_score": 95,
+    "image": "RL_Cottrell Double-Breasted Cocktail Dress_front.avif"
+  },
+  {
+    "hair_color": "black",
+    "hair_length": "long",
+    "eye_color": "brown",
+    "skin_tone": "medium",
+    "age_range": "18-25",
+    "face_shape": "oval",
+    "confidence_score": 95,
+    "image": "RL_Satin_Midi_Slip_Dress_front.avif"
+  },
+  {
+    "hair_color": "brown",
+    "hair_length": "long",
+    "eye_color": "brown",
+    "skin_tone": "fair",
+    "age_range": "18-25",
+    "face_shape": "oval",
+    "confidence_score": 90,
+    "image": "s7-AI211A89037001_alternate10.avif"
+  },
+  {
+    "hair_color": "black",
+    "hair_length": "unknown",
+    "eye_color": "brown",
+    "skin_tone": "medium",
+    "age_range": "18-25",
+    "face_shape": "oval",
+    "confidence_score": 95,
+    "image": "s7-AI253P03580001_alternate1.avif"
+  },
+  {
+    "hair_color": "black",
+    "hair_length": "short",
+    "eye_color": "brown",
+    "skin_tone": "brown",
+    "age_range": "25-35",
+    "face_shape": "oval",
+    "confidence_score": 95,
+    "image": "s7-AI253P03580001_alternate10.avif"
+  },
+  {
+    "hair_color": "brown",
+    "hair_length": "long",
+    "eye_color": "brown",
+    "skin_tone": "medium",
+    "age_range": "18-25",
+    "face_shape": "oval",
+    "confidence_score": 85,
+    "image": "s7-AI253P03617001_alternate10.avif"
+  }
+]

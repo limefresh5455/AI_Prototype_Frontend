@@ -1,0 +1,16 @@
+Analyze the primary dress worn by the model.
+
+Return ONLY JSON:
+
+{
+  "dress_category": "cocktail_dress | evening_dress | slip_dress | blazer_dress | casual_dress | other",
+  "dress_color": "dominant color only",
+  "dress_length": "mini | midi | maxi | knee_length | unknown",
+  "dress_style": "elegant | minimalist | glamorous | casual | modern | classic | other",
+  "confidence": 0-100
+}
+
+Rules:
+- Focus only on the primary garment.
+- Normalize color to common names.
+- No explanations.

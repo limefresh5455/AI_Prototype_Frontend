@@ -1,0 +1,152 @@
+[
+  {
+    "hair_color": "black",
+    "hair_length": "unknown",
+    "eye_color": "brown",
+    "skin_tone": "fair",
+    "age_range": "18-25",
+    "face_shape": "oval",
+    "confidence_score": 90,
+    "image": "01067004800-a1.jpg"
+  },
+  {
+    "hair_color": "brown",
+    "hair_length": "unknown",
+    "eye_color": "brown",
+    "skin_tone": "fair",
+    "age_range": "25-35",
+    "face_shape": "oval",
+    "confidence_score": 85,
+    "image": "01355011800-a4.jpg"
+  },
+  {
+    "hair_color": "black",
+    "hair_length": "short",
+    "eye_color": "brown",
+    "skin_tone": "brown",
+    "age_range": "18-25",
+    "face_shape": "oval",
+    "confidence_score": 95,
+    "image": "02298459093-a1.jpg"
+  },
+  {
+    "hair_color": "black",
+    "hair_length": "unknown",
+    "eye_color": "brown",
+    "skin_tone": "brown",
+    "age_range": "18-25",
+    "face_shape": "oval",
+    "confidence_score": 90,
+    "image": "02298459093-a3.jpg"
+  },
+  {
+    "hair_color": "black",
+    "hair_length": "unknown",
+    "eye_color": "brown",
+    "skin_tone": "brown",
+    "age_range": "18-25",
+    "face_shape": "oval",
+    "confidence_score": 90,
+    "image": "02298459093-p.jpg"
+  },
+  {
+    "hair_color": "brown",
+    "hair_length": "short",
+    "eye_color": "blue",
+    "skin_tone": "fair",
+    "age_range": "18-25",
+    "face_shape": "oval",
+    "confidence_score": 90,
+    "image": "02756144802-a1.jpg"
+  },
+  {
+    "hair_color": "brown",
+    "hair_length": "short",
+    "eye_color": "blue",
+    "skin_tone": "fair",
+    "age_range": "18-25",
+    "face_shape": "square",
+    "confidence_score": 95,
+    "image": "02756144802-a3.jpg"
+  },
+  {
+    "hair_color": "brown",
+    "hair_length": "short",
+    "eye_color": "unknown",
+    "skin_tone": "fair",
+    "age_range": "18-25",
+    "face_shape": "square",
+    "confidence_score": 80,
+    "image": "02756144802-p.jpg"
+  },
+  {
+    "hair_color": "brown",
+    "hair_length": "long",
+    "eye_color": "unknown",
+    "skin_tone": "fair",
+    "age_range": "18-25",
+    "face_shape": "square",
+    "confidence_score": 85,
+    "image": "04661309070-a2.jpg"
+  },
+  {
+    "hair_color": "brown",
+    "hair_length": "long",
+    "eye_color": "blue",
+    "skin_tone": "fair",
+    "age_range": "18-25",
+    "face_shape": "oval",
+    "confidence_score": 90,
+    "image": "04661309070-a3.jpg"
+  },
+  {
+    "hair_color": "brown",
+    "hair_length": "long",
+    "eye_color": "unknown",
+    "skin_tone": "fair",
+    "age_range": "18-25",
+    "face_shape": "unknown",
+    "confidence_score": 60,
+    "image": "04661309070-a4.jpg"
+  },
+  {
+    "hair_color": "brown",
+    "hair_length": "long",
+    "eye_color": "unknown",
+    "skin_tone": "fair",
+    "age_range": "18-25",
+    "face_shape": "oval",
+    "confidence_score": 85,
+    "image": "04661309070-p.jpg"
+  },
+  {
+    "hair_color": "blonde",
+    "hair_length": "long",
+    "eye_color": "unknown",
+    "skin_tone": "fair",
+    "age_range": "18-25",
+    "face_shape": "square",
+    "confidence_score": 85,
+    "image": "05344102800-a1.jpg"
+  },
+  {
+    "hair_color": "brown",
+    "hair_length": "long",
+    "eye_color": "unknown",
+    "skin_tone": "fair",
+    "age_range": "18-25",
+    "face_shape": "oval",
+    "confidence_score": 85,
+    "image": "05344102800-a4.jpg"
+  },
+  {
+    "hair_color": "brown",
+    "hair_length": "long",
+    "eye_color": "unknown",
+    "skin_tone": "fair",
+    "age_range": "18-25",
+    "face_shape": "oval",
+    "confidence_score": 85,
+    "image": "05344102800-p.jpg"
+  }
+]

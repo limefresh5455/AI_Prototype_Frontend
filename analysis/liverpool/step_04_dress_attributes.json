@@ -1,0 +1,146 @@
+[
+  {
+    "dress_category": "evening_dress",
+    "dress_color": "dark green",
+    "dress_length": "maxi",
+    "dress_style": "elegant",
+    "confidence": 100,
+    "image": "1174973888.avif"
+  },
+  {
+    "dress_category": "evening_dress",
+    "dress_color": "green",
+    "dress_length": "maxi",
+    "dress_style": "elegant",
+    "confidence": 95,
+    "image": "1174973888_2p copy.jpg"
+  },
+  {
+    "dress_category": "evening_dress",
+    "dress_color": "emerald green",
+    "dress_length": "maxi",
+    "dress_style": "elegant | glamorous",
+    "confidence": 95,
+    "image": "1174973888_2p.avif"
+  },
+  {
+    "dress_category": "evening_dress",
+    "dress_color": "black and gold",
+    "dress_length": "maxi",
+    "dress_style": "glamorous",
+    "confidence": 100,
+    "image": "1178250911 copy.jpg"
+  },
+  {
+    "dress_category": "evening_dress",
+    "dress_color": "black and gold",
+    "dress_length": "maxi",
+    "dress_style": "glamorous",
+    "confidence": 100,
+    "image": "1178250911.avif"
+  },
+  {
+    "dress_category": "evening_dress",
+    "dress_color": "black and gold",
+    "dress_length": "maxi",
+    "dress_style": "glamorous",
+    "confidence": 95,
+    "image": "1178250911_2p.avif"
+  },
+  {
+    "dress_category": "evening_dress",
+    "dress_color": "black",
+    "dress_length": "maxi",
+    "dress_style": "elegant",
+    "confidence": 100,
+    "image": "1178251739.avif"
+  },
+  {
+    "dress_category": "evening_dress",
+    "dress_color": "black",
+    "dress_length": "maxi",
+    "dress_style": "elegant | modern | classic",
+    "confidence": 95,
+    "image": "1178251739_2p.avif"
+  },
+  {
+    "dress_category": "cocktail_dress",
+    "dress_color": "black",
+    "dress_length": "knee_length",
+    "dress_style": "elegant",
+    "confidence": 95,
+    "image": "1179923676.avif"
+  },
+  {
+    "dress_category": "cocktail_dress",
+    "dress_color": "black",
+    "dress_length": "knee_length",
+    "dress_style": "elegant",
+    "confidence": 95,
+    "image": "1179923676_2p copy.jpg"
+  },
+  {
+    "dress_category": "cocktail_dress",
+    "dress_color": "black",
+    "dress_length": "knee_length",
+    "dress_style": "elegant",
+    "confidence": 95,
+    "image": "1179923676_2p.avif"
+  },
+  {
+    "dress_category": "cocktail_dress",
+    "dress_color": "black",
+    "dress_length": "midi",
+    "dress_style": "elegant",
+    "confidence": 95,
+    "image": "1185243407.avif"
+  },
+  {
+    "dress_category": "cocktail_dress",
+    "dress_color": "black",
+    "dress_length": "unknown",
+    "dress_style": "elegant",
+    "confidence": 95,
+    "image": "1185243407_3p.avif"
+  },
+  {
+    "dress_category": "evening_dress",
+    "dress_color": "teal blue with a brown and beige floral print",
+    "dress_length": "midi",
+    "dress_style": "elegant",
+    "confidence": 95,
+    "image": "1186056392.avif"
+  },
+  {
+    "dress_category": "evening_dress",
+    "dress_color": "blue",
+    "dress_length": "maxi",
+    "dress_style": "elegant",
+    "confidence": 95,
+    "image": "1186056392_2p.avif"
+  },
+  {
+    "dress_category": "cocktail_dress",
+    "dress_color": "pink",
+    "dress_length": "mini",
+    "dress_style": "elegant",
+    "confidence": 95,
+    "image": "1187083270.avif"
+  },
+  {
+    "dress_category": "cocktail_dress",
+    "dress_color": "pink",
+    "dress_length": "mini",
+    "dress_style": "elegant",
+    "confidence": 95,
+    "image": "1187083270_2p copy.jpg"
+  },
+  {
+    "dress_category": "cocktail_dress",
+    "dress_color": "pink",
+    "dress_length": "mini",
+    "dress_style": "elegant",
+    "confidence": 95,
+    "image": "1187083270_2p.avif"
+  }
+]

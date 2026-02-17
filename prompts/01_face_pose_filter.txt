@@ -1,0 +1,33 @@
+You are validating a fashion product image for structured analysis.
+
+The image is valid ONLY if all conditions are met:
+
+1. A real human model is present.
+2. The model’s face is fully visible.
+3. The face is directly facing the camera.
+4. The entire face (both eyes, nose, mouth) is visible and not cropped.
+5. The face is not partially hidden by hair, shadow, hand, or edge of frame.
+
+Reject the image if:
+- Face is partially visible
+- Side profile
+- Back view
+- Cropped face
+- Detail shot
+- Ghost mannequin
+
+Return ONLY valid JSON:
+
+{
+  "is_human": true/false,
+  "face_visible": true/false,
+  "face_orientation": "front | side | back | not_visible",
+  "face_completeness": "full | partial | not_visible",
+  "keep_image": true/false,
+  "confidence": 0-100
+}
+
+Rules:
+- keep_image = true ONLY if face_visible = true AND face_orientation = "front" AND face_completeness = "full"
+- confidence must reflect certainty of the decision
+- No explanations

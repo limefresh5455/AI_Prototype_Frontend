@@ -1,0 +1,122 @@
+[
+  {
+    "dress_category": "slip_dress | evening_dress",
+    "dress_color": "black",
+    "dress_length": "maxi",
+    "dress_style": "elegant | minimalist",
+    "confidence": 95,
+    "image": "01067004800-a1.jpg"
+  },
+  {
+    "dress_category": "cocktail_dress",
+    "dress_color": "black",
+    "dress_length": "unknown",
+    "dress_style": "minimalist",
+    "confidence": 85,
+    "image": "01355011800-a4.jpg"
+  },
+  {
+    "dress_category": "cocktail_dress",
+    "dress_color": "black",
+    "dress_length": "mini",
+    "dress_style": "elegant",
+    "confidence": 95,
+    "image": "02298459093-a1.jpg"
+  },
+  {
+    "dress_category": "cocktail_dress",
+    "dress_color": "black",
+    "dress_length": "mini",
+    "dress_style": "modern",
+    "confidence": 95,
+    "image": "02298459093-a3.jpg"
+  },
+  {
+    "dress_category": "cocktail_dress",
+    "dress_color": "black",
+    "dress_length": "mini",
+    "dress_style": "modern",
+    "confidence": 95,
+    "image": "02298459093-p.jpg"
+  },
+  {
+    "dress_category": "cocktail_dress",
+    "dress_color": "dark grey",
+    "dress_length": "knee_length",
+    "dress_style": "minimalist",
+    "confidence": 95,
+    "image": "02756144802-a1.jpg"
+  },
+  {
+    "dress_category": "cocktail_dress",
+    "dress_color": "charcoal grey",
+    "dress_length": "midi",
+    "dress_style": "minimalist",
+    "confidence": 95,
+    "image": "02756144802-a3.jpg"
+  },
+  {
+    "dress_category": "cocktail_dress",
+    "dress_color": "dark gray",
+    "dress_length": "midi",
+    "dress_style": "minimalist",
+    "confidence": 95,
+    "image": "02756144802-p.jpg"
+  },
+  {
+    "dress_category": "cocktail_dress",
+    "dress_color": "off-white with black polka dots",
+    "dress_length": "mini",
+    "dress_style": "modern",
+    "confidence": 95,
+    "image": "04661309070-a2.jpg"
+  },
+  {
+    "dress_category": "cocktail_dress",
+    "dress_color": "off-white and black",
+    "dress_length": "mini",
+    "dress_style": "modern",
+    "confidence": 95,
+    "image": "04661309070-a3.jpg"
+  },
+  {
+    "dress_category": "cocktail_dress",
+    "dress_color": "off-white with black polka dots",
+    "dress_length": "mini",
+    "dress_style": "modern",
+    "confidence": 95,
+    "image": "04661309070-a4.jpg"
+  },
+  {
+    "dress_category": "cocktail_dress",
+    "dress_color": "White with black polka dots",
+    "dress_length": "mini",
+    "dress_style": "modern",
+    "confidence": 95,
+    "image": "04661309070-p.jpg"
+  },
+  {
+    "dress_category": "cocktail_dress | evening_dress | slip_dress",
+    "dress_color": "black",
+    "dress_length": "midi",
+    "dress_style": "elegant | modern | glamorous",
+    "confidence": 100,
+    "image": "05344102800-a1.jpg"
+  },
+  {
+    "dress_category": "cocktail_dress | evening_dress | slip_dress",
+    "dress_color": "black",
+    "dress_length": "midi",
+    "dress_style": "elegant | minimalist | modern",
+    "confidence": 100,
+    "image": "05344102800-a4.jpg"
+  },
+  {
+    "dress_category": "slip_dress",
+    "dress_color": "black",
+    "dress_length": "unknown",
+    "dress_style": "elegant",
+    "confidence": 95,
+    "image": "05344102800-p.jpg"
+  }
+]

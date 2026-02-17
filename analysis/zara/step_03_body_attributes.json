@@ -1,0 +1,107 @@
+[
+  {
+    "body_type": "thin",
+    "height_category": "tall",
+    "pose": "seated",
+    "confidence": 90,
+    "image": "01067004800-a1.jpg"
+  },
+  {
+    "body_type": "thin",
+    "height_category": "unknown",
+    "pose": "confident_standing",
+    "confidence": 90,
+    "image": "01355011800-a4.jpg"
+  },
+  {
+    "body_type": "thin",
+    "height_category": "tall",
+    "pose": "confident_standing",
+    "confidence": 95,
+    "image": "02298459093-a1.jpg"
+  },
+  {
+    "body_type": "thin",
+    "height_category": "tall",
+    "pose": "walking",
+    "confidence": 95,
+    "image": "02298459093-a3.jpg"
+  },
+  {
+    "body_type": "thin",
+    "height_category": "tall",
+    "pose": "confident_standing",
+    "confidence": 95,
+    "image": "02298459093-p.jpg"
+  },
+  {
+    "body_type": "thin",
+    "height_category": "unknown",
+    "pose": "confident_standing",
+    "confidence": 95,
+    "image": "02756144802-a1.jpg"
+  },
+  {
+    "body_type": "thin",
+    "height_category": "unknown",
+    "pose": "seated",
+    "confidence": 95,
+    "image": "02756144802-a3.jpg"
+  },
+  {
+    "body_type": "thin",
+    "height_category": "tall",
+    "pose": "confident_standing",
+    "confidence": 95,
+    "image": "02756144802-p.jpg"
+  },
+  {
+    "body_type": "thin",
+    "height_category": "unknown",
+    "pose": "confident_standing",
+    "confidence": 95,
+    "image": "04661309070-a2.jpg"
+  },
+  {
+    "body_type": "thin",
+    "height_category": "tall",
+    "pose": "relaxed_standing",
+    "confidence": 90,
+    "image": "04661309070-a3.jpg"
+  },
+  {
+    "body_type": "thin",
+    "height_category": "average",
+    "pose": "confident_standing",
+    "confidence": 95,
+    "image": "04661309070-a4.jpg"
+  },
+  {
+    "body_type": "thin",
+    "height_category": "tall",
+    "pose": "confident_standing",
+    "confidence": 95,
+    "image": "04661309070-p.jpg"
+  },
+  {
+    "body_type": "thin",
+    "height_category": "unknown",
+    "pose": "seated",
+    "confidence": 95,
+    "image": "05344102800-a1.jpg"
+  },
+  {
+    "body_type": "thin",
+    "height_category": "tall",
+    "pose": "confident_standing",
+    "confidence": 95,
+    "image": "05344102800-a4.jpg"
+  },
+  {
+    "body_type": "thin",
+    "height_category": "tall",
+    "pose": "other",
+    "confidence": 95,
+    "image": "05344102800-p.jpg"
+  }
+]

@@ -1,0 +1,92 @@
+{
+  "brand": "ralph_lauren",
+  "image_stats": {
+    "total_images": 39,
+    "accepted_images": 18,
+    "rejected_images": 21
+  },
+  "attribute_frequencies": {
+    "hair_color": {
+      "brown": 10,
+      "blonde": 5,
+      "black": 3
+    },
+    "hair_length": {
+      "long": 13,
+      "medium": 2,
+      "short": 2
+    },
+    "eye_color": {
+      "brown": 14,
+      "blue": 1
+    },
+    "skin_tone": {
+      "fair": 13,
+      "medium": 4,
+      "brown": 1
+    },
+    "age_range": {
+      "25-35": 9,
+      "18-25": 9
+    },
+    "face_shape": {
+      "oval": 13,
+      "square": 4
+    },
+    "confidence_score": {
+      "95": 10,
+      "85": 2,
+      "90": 5,
+      "60": 1
+    },
+    "body_type": {
+      "thin": 18
+    },
+    "height_category": {
+      "tall": 16
+    },
+    "pose": {
+      "confident_standing": 15,
+      "relaxed_standing": 3
+    },
+    "confidence": {
+      "100": 6,
+      "95": 12
+    },
+    "dress_category": {
+      "evening_dress": 2,
+      "cocktail_dress": 7,
+      "blazer_dress": 3,
+      "casual_dress": 3,
+      "slip_dress": 1,
+      "evening_dress | slip_dress": 1,
+      "slip_dress | evening_dress": 1
+    },
+    "dress_color": {
+      "navy blue": 3,
+      "black": 5,
+      "dark blue": 2,
+      "brown": 2,
+      "Brown and copper sequins": 1,
+      "dark navy": 1,
+      "red and white striped": 2,
+      "olive green": 1,
+      "off-white": 1
+    },
+    "dress_length": {
+      "midi": 7,
+      "mini": 5,
+      "maxi": 2,
+      "knee_length": 1
+    },
+    "dress_style": {
+      "elegant | minimalist | modern": 2,
+      "elegant": 5,
+      "glamorous": 5,
+      "casual": 1,
+      "classic": 3,
+      "elegant | minimalist": 1,
+      "minimalist | elegant | modern": 1
+    }
+  }
+}

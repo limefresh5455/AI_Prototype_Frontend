@@ -1,0 +1,85 @@
+{
+  "brand": "liverpool",
+  "image_stats": {
+    "total_images": 30,
+    "accepted_images": 18,
+    "rejected_images": 12
+  },
+  "attribute_frequencies": {
+    "hair_color": {
+      "brown": 12,
+      "black": 4,
+      "blonde": 1
+    },
+    "hair_length": {
+      "long": 8,
+      "medium": 3,
+      "short": 5
+    },
+    "eye_color": {
+      "brown": 9,
+      "blue": 1
+    },
+    "skin_tone": {
+      "fair": 14,
+      "medium": 2,
+      "brown": 1
+    },
+    "age_range": {
+      "35-45": 3,
+      "18-25": 7,
+      "25-35": 7
+    },
+    "face_shape": {
+      "oval": 17
+    },
+    "confidence_score": {
+      "85": 9,
+      "90": 6,
+      "50": 1,
+      "95": 2
+    },
+    "body_type": {
+      "thin": 17,
+      "average": 1
+    },
+    "height_category": {
+      "tall": 15,
+      "average": 2
+    },
+    "pose": {
+      "confident_standing": 17,
+      "relaxed_standing": 1
+    },
+    "confidence": {
+      "95": 14,
+      "100": 4
+    },
+    "dress_category": {
+      "evening_dress": 10,
+      "cocktail_dress": 8
+    },
+    "dress_color": {
+      "blue": 1,
+      "pink": 3,
+      "black and gold": 3,
+      "black": 7,
+      "dark green": 1,
+      "emerald green": 1,
+      "teal blue with a brown and beige floral print": 1,
+      "green": 1
+    },
+    "dress_length": {
+      "maxi": 9,
+      "mini": 3,
+      "knee_length": 3,
+      "midi": 2
+    },
+    "dress_style": {
+      "elegant": 13,
+      "glamorous": 3,
+      "elegant | modern | classic": 1,
+      "elegant | glamorous": 1
+    }
+  }
+}

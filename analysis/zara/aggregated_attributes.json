@@ -1,0 +1,90 @@
+{
+  "brand": "zara",
+  "image_stats": {
+    "total_images": 28,
+    "accepted_images": 15,
+    "rejected_images": 13
+  },
+  "attribute_frequencies": {
+    "hair_color": {
+      "brown": 10,
+      "black": 4,
+      "blonde": 1
+    },
+    "eye_color": {
+      "brown": 5,
+      "blue": 3
+    },
+    "skin_tone": {
+      "fair": 12,
+      "brown": 3
+    },
+    "age_range": {
+      "25-35": 1,
+      "18-25": 14
+    },
+    "face_shape": {
+      "oval": 10,
+      "square": 4
+    },
+    "confidence_score": {
+      "85": 6,
+      "90": 5,
+      "95": 2,
+      "80": 1,
+      "60": 1
+    },
+    "body_type": {
+      "thin": 15
+    },
+    "pose": {
+      "confident_standing": 9,
+      "walking": 1,
+      "seated": 3,
+      "relaxed_standing": 1,
+      "other": 1
+    },
+    "confidence": {
+      "85": 1,
+      "95": 12,
+      "100": 2
+    },
+    "dress_category": {
+      "cocktail_dress": 11,
+      "cocktail_dress | evening_dress | slip_dress": 2,
+      "slip_dress | evening_dress": 1,
+      "slip_dress": 1
+    },
+    "dress_color": {
+      "black": 8,
+      "charcoal grey": 1,
+      "off-white with black polka dots": 2,
+      "dark grey": 1,
+      "off-white and black": 1,
+      "dark gray": 1,
+      "White with black polka dots": 1
+    },
+    "dress_style": {
+      "minimalist": 4,
+      "modern": 6,
+      "elegant | minimalist | modern": 1,
+      "elegant | modern | glamorous": 1,
+      "elegant": 2,
+      "elegant | minimalist": 1
+    },
+    "height_category": {
+      "tall": 9,
+      "average": 1
+    },
+    "dress_length": {
+      "mini": 7,
+      "midi": 4,
+      "knee_length": 1,
+      "maxi": 1
+    },
+    "hair_length": {
+      "short": 4,
+      "long": 7
+    }
+  }
+}

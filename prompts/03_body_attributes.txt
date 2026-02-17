@@ -1,0 +1,16 @@
+Analyze the model’s overall silhouette and pose.
+
+Return ONLY JSON:
+
+{
+  "body_type": "thin | average | plus_size | unknown",
+  "height_category": "short | average | tall | unknown",
+  "pose": "confident_standing | relaxed_standing | walking | seated | other",
+  "confidence": 0-100
+}
+
+Rules:
+- Base body_type on silhouette, not measurement.
+- Height is relative visual estimation only.
+- Use controlled pose labels when possible.
+- No explanations.
